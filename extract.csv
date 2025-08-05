@@ -1,0 +1,69 @@
+﻿type,latitude,longitude,name
+inbs_civ,48.74109315,2.486265798,Sodern
+inbs_civ,44.33569356,4.722788514,Orano Démantèlement
+cnpe,44.10453087,0.849917792,Golfech
+cnpe,45.25385976,-0.686337983,Le Blayais
+cnpe,44.32680778,4.726377975,Tricastin
+cnpe,44.14239043,4.710296351,Marcoule
+cnpe,44.63169632,4.754914346,Cruas
+cnpe,45.40735421,4.754627302,Saint-Alban
+cnpe,45.7980238,5.268207215,Bugey
+cnpe,47.22960258,0.172212875,Chinon
+cnpe,46.45495606,0.654138367,Civaux
+cnpe,49.53789299,-1.881293652,Flamanville
+cnpe,49.85865126,0.638567238,Paluel
+cnpe,49.97706813,1.213543936,Penly
+cnpe,51.01456503,2.13592761,Gravelines
+cnpe,50.08841813,4.7895703,Chooz
+cnpe,49.41376246,6.218070745,Cattenom
+cnpe,48.51301874,3.516656768,Nogent
+cnpe,47.73221096,2.520106191,Dampierre
+cnpe,45.75730735,5.473680797,Creys-Malville
+cnpe,47.51010788,2.875366687,Belleville
+cnpe,47.72023261,1.578481437,Saint-Laurent-des-Eaux
+mil,49.02807296,1.221579737,BA 105 Evreux-Fauville
+mil,44.82050273,-0.70885037,BA 106 Bordeaux-Mérignac
+mil,48.77099555,2.201966037,BA 107 Villacoublay
+mil,49.25401653,2.514655114,BA 110 Creil
+mil,44.13867565,4.864286979,BA 115 Orange-Caritat
+mil,47.78624051,6.355856805,BA 116 Luxeuil-Saint Sauveur
+mil,43.91080329,-0.504078735,BA 118 Mont-de-Marsan
+mil,44.53850831,-1.108248196,BA 120 Cazaux
+mil,47.98653797,1.764775315,BA 123 Orléans-Bricy
+mil,41.92148408,9.401933468,BA 126 Solenzara
+mil,48.58357412,5.955789643,BA 133 Nancy-Ochey
+mil,47.31940717,1.694086611,BA 273 Romorantin-Pruniers
+mil,45.98423163,5.334855224,BA 278 Ambérieu-en-Bugey
+mil,47.43252303,0.721344206,BA 705 Tours
+dam,48.59475904,2.202679222,DAM Bruyères-le-Châtel
+dam,43.68561585,5.761260062,DAM Cadarache
+dam,44.73756751,1.733220261,DAM Gramat
+dam,44.64760389,-0.792018406,DAM Le Barp (CESTA)
+dam,47.29048237,0.667361084,DAM Le Ripault
+dam,47.57976166,4.869220203,DAM Valduc
+dga,44.3665862,-1.260437443,DGA EM Landes (CELM)
+dga,43.02514863,6.462924735,DGA EM Méditérranée (CEM)
+dga,44.82414446,-0.890674078,DGA EM Gironde (CAEPE)
+order,47.05414542,2.646904645,Escadron SYDEREC
+order,48.60260515,2.326487242,BA 217 Brétigny-sur-Orge
+order,47.2890468,2.591359978,Station hertzienne militaire d'Henrichemont
+order,43.68142927,2.727874208,Station hertzienne de Lacaune
+order,48.77123188,3.889781079,Station hertzienne militaire du Mont-Août
+order,45.65354348,3.808569806,Station hertzienne militaire de Pierre-sur-Haute
+order,48.54483449,2.576286584,CTM Sainte-Assise
+order,46.71256983,1.244815228,CTM Rosnay
+order,43.38683406,2.097473006,CTM Villemagne
+order,43.28037128,2.12358493,CTM Villepinte
+order,48.63753963,-4.350703523,CTM Kerlouan
+command,48.83397863,2.280646966,EMA
+command,48.38058477,-4.495943452,EMFOST
+command,49.03400825,2.224802171,BA 921 Taverny (EMFAS)
+command,45.84914678,4.77986212,BA 942 Lyon-Mont Verdun (COFAS)
+command,43.10236958,5.839354221,Centre d'Opérations FANu (COFANU)
+weapons,48.63336645,4.900189732,BA 113 Saint-Dizier
+weapons,43.51807141,4.932423244,BA 125 Istres-Le-Tubé
+weapons,47.05270628,2.633394403,BA 702 Avord
+weapons,48.30214922,-4.510305345,Île Longue (FOST)
+weapons,43.11878916,5.911941025,Port militaire de Toulon
+weapons,49.65365196,-1.633459618,Port militaire de Cherbourg
+weapons,48.37337706,-4.510850062,Port militaire de Brest
